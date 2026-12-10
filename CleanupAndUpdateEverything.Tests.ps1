@@ -9,7 +9,7 @@ BeforeAll {
     $commandsToStub = @(
         "$sysDir\dism.exe", "$sysDir\sfc.exe", "$sysDir\ipconfig.exe", "$sysDir\netsh.exe",
         $wingetPath, "$sysDir\usoclient.exe", "$sysDir\chkdsk.exe", 'Optimize-Volume',
-        'Import-Module', 'Clear-RecycleBin', 'Stop-Service', 'Start-Service'
+        'Import-Module', 'Stop-Service', 'Start-Service'
     )
     foreach ($cmd in $commandsToStub) {
         if (-not (Get-Command $cmd -ErrorAction SilentlyContinue)) {
